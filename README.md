@@ -39,3 +39,6 @@ wc -m /tmp/run1/entry.txt  # 133 characters including the newline
 ## License
 
 MIT — see `LICENSE`.
+
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/arwin0204/late-line-big-laugh/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/arwin0204/late-line-big-laugh/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
